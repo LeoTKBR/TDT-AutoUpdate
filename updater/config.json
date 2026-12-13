@@ -1,0 +1,10 @@
+{
+  "autoUpdate": true,
+  "initialVersion": null,
+  "approvedVersion": null,
+  "startOfflineOnApiError": false,
+  "allowFullZipFallback": true,
+  "maxBackups": 5,
+  "timeoutSeconds": 30,
+  "downloadRetries": 3
+}
