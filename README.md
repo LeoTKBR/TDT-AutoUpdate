@@ -161,5 +161,3 @@ python3 -m unittest discover -s tests -v
 - [MafiaHub Framework](https://github.com/MafiaHub/Framework)
 - [LatchAdmin — public endpoint reference](https://github.com/heylatch/latchadmin/blob/main/internal/release/release.go)
 - [Python 3.14.11 — official distribution and checksum](https://www.python.org/downloads/release/python-31411/)
-
-An independent project by the Travessa do Tranco community.
